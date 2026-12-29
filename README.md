@@ -1,10 +1,16 @@
 # atlas-133-frequencyshifter
 
-Minimal linear frequency shifter using Signalsmith's IIR Hilbert filter for Bode sidebands
+**Sideband prism** · Shift frequencies along a drawn trajectory.
+
+![Atlas 133 Sideband prism CLAP editor with Shift, Range, Sweep and Blend controls](docs/screenshot.png)
+
+[More in Modulation and pitch](https://github.com/offlineartisan/gedk-atlas#modulation-and-pitch) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Speechrezz/FrequencyShifter](https://github.com/Speechrezz/FrequencyShifter) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Minimal linear frequency shifter using Signalsmith's IIR Hilbert filter for Bode sidebands
 
 ## Download (Linux & macOS CLAP)
 
