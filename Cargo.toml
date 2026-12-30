@@ -1,6 +1,6 @@
 [package]
 name = "atlas-133-frequencyshifter"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Minimal linear frequency shifter using Signalsmith's IIR Hilbert filter for Bode sidebands"
